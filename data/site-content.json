@@ -27,6 +27,11 @@
     "title": "SESSIONS",
     "items": [
       {
+        "title": "Set B2b Dj Pellegrine & Dj Zartan",
+        "subtitle": "Gravado na Soundmusic",
+        "url": "https://www.youtube.com/watch?v=6JLAdpEJOgk"
+      },
+      {
         "title": "Live Set - DJ Pellegrine Funk Sub Mundo",
         "subtitle": "Gravado em São Paulo",
         "url": "https://youtu.be/lh19orJjJo0?si=ZV8aCDr-DFvt4moB"
@@ -60,6 +65,16 @@
         "name": "FLUXO 360",
         "place": "DOKA BAR",
         "date": "22/08"
+      },
+      {
+        "name": "SAD BAILE",
+        "place": "TETRIZ CAMPINAS",
+        "date": "22/08"
+      },
+      {
+        "name": "CALOURADA DA USF",
+        "place": "LOVE HAUS",
+        "date": "29/08"
       }
     ]
   },
