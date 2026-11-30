@@ -16,11 +16,11 @@
     },
     {
       "label": "Shows",
-      "value": "100+"
+      "value": "500+"
     },
     {
       "label": "Streams",
-      "value": "230k+"
+      "value": "300k+"
     }
   ],
   "sessions": {
@@ -52,19 +52,19 @@
     "title": "AGENDA",
     "events": [
       {
-        "name": "BY SELECT",
-        "place": "TERRAZO",
-        "date": "07/08"
+        "name": "SPACE PUB",
+        "place": "HORTOLANDIA SP",
+        "date": "11/12"
       },
       {
-        "name": "SUBMUNDO 808",
-        "place": "KOMPLEXO TEMPO",
-        "date": "08/08"
-      },
-      {
-        "name": "BAILE NO PORÃO",
+        "name": "FLUXO 360",
         "place": "DOKA BAR",
-        "date": "15/08"
+        "date": "12/12"
+      },
+      {
+        "name": "SAD BAILE",
+        "place": "CAMPINAS SP",
+        "date": "12/12"
       },
       {
         "name": "FLUXO 360",
@@ -72,14 +72,14 @@
         "date": "22/08"
       },
       {
-        "name": "SAD BAILE",
-        "place": "TETRIZ CAMPINAS",
-        "date": "22/08"
+        "name": "ARQ SUBMUNDO",
+        "place": "RIBEIRÃO PRETO",
+        "date": "18/12"
       },
       {
-        "name": "CALOURADA DA USF",
-        "place": "LOVE HAUS",
-        "date": "29/08"
+        "name": "MANDELÃO NO DOKA",
+        "place": "DOKA BAR",
+        "date": "27/12"
       }
     ]
   },
@@ -118,8 +118,8 @@
       },
       {
         "type": "musica",
-        "title": "Vai Tomando e Recebendo",
-        "url": "https://www.youtube.com/watch?v=oe0kQPkU_3I",
+        "title": "Fode",
+        "url": "https://www.youtube.com/watch?v=6lhWuYkwiL0",
         "thumbnail": ""
       },
       {
@@ -130,14 +130,14 @@
       },
       {
         "type": "musica",
-        "title": "Só vou Te Arrasta pro Beko",
-        "url": "https://www.youtube.com/watch?v=c4mCxKQuKIo",
+        "title": "Ride Bruxaria",
+        "url": "https://www.youtube.com/watch?v=lwtAdSjqop4",
         "thumbnail": ""
       },
       {
         "type": "musica",
-        "title": "multa Por Causa De Puta",
-        "url": "https://www.youtube.com/watch?v=1LZOT2mByZk",
+        "title": "Atormentação aos Reliquias",
+        "url": "https://www.youtube.com/watch?v=cyferD4wqBw",
         "thumbnail": ""
       },
       {
@@ -166,8 +166,8 @@
       },
       {
         "type": "musica",
-        "title": "Trava por Cima do Pau",
-        "url": "https://www.youtube.com/watch?v=Bodsk9RdQd4",
+        "title": "Tokyo bruxaria",
+        "url": "https://www.youtube.com/watch?v=a46WinHKNic",
         "thumbnail": ""
       },
       {
@@ -184,14 +184,14 @@
       },
       {
         "type": "musica",
-        "title": "Mandelão",
-        "url": "https://www.youtube.com/watch?v=B4ShiD4Uveg",
+        "title": "Varetada do Submundo",
+        "url": "https://www.youtube.com/watch?v=BB2ST5aJCiY",
         "thumbnail": ""
       },
       {
         "type": "musica",
-        "title": "Tá de Baixo da Calcinha",
-        "url": "https://www.youtube.com/watch?v=b5AT2gRzeFA",
+        "title": "60 de Novo",
+        "url": "https://www.youtube.com/watch?v=2jvkNR_Qaco",
         "thumbnail": ""
       },
       {
