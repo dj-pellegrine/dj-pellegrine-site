@@ -444,13 +444,17 @@ button {
 }
 
 .scroll-row {
-  display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: minmax(78%, 1fr);
+  display: flex;
+  flex-wrap: nowrap;
   gap: 16px;
   overflow-x: auto;
+  overflow-y: hidden;
   padding-bottom: 16px;
   scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  overscroll-behavior-inline: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
 }
 
 .scroll-row::-webkit-scrollbar {
@@ -458,7 +462,10 @@ button {
 }
 
 .set-card {
-  scroll-snap-align: center;
+  flex: 0 0 82%;
+  min-width: 0;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -871,8 +878,8 @@ button {
     margin-top: -28px;
   }
 
-  .scroll-row {
-    grid-auto-columns: minmax(45%, 1fr);
+  .set-card {
+    flex-basis: calc(50% - 8px);
   }
 
   .bottom-nav {
@@ -899,10 +906,6 @@ button {
 @media (min-width: 1024px) {
   .hero {
     min-height: clamp(560px, 58vh, 720px);
-  }
-
-  .scroll-row {
-    grid-auto-columns: minmax(30%, 1fr);
   }
 
   .music-groups {
